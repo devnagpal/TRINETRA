@@ -33,6 +33,7 @@ There shall never be multiple architectural sources.
 Before writing a single line of code, every contributor shall:
 
 - Read `MASTER_CONTEXT.md` completely.
+- Read `MODULE_OWNERSHIP.md` completely.
 - Read this document completely.
 - Understand their assigned module responsibilities.
 - Understand the Digital Twin philosophy.
@@ -92,6 +93,7 @@ Examples include:
 - Mobile
 - AI
 - IoT
+- Digital Twin
 
 Ownership means implementation responsibility.
 
@@ -113,6 +115,21 @@ Contributors shall:
 - Avoid duplicating responsibilities owned by another module.
 
 Modules collaborate through documented contracts—not shared assumptions.
+
+# Respect Module Ownership
+
+Module ownership is formally defined in MODULE_OWNERSHIP.md.
+
+Every contributor shall respect:
+
+- Ownership boundaries.
+- Public interfaces.
+- Consumed dependencies.
+- Provided interfaces.
+
+Contributors shall never duplicate responsibilities owned by another module.
+
+Questions regarding ownership shall be resolved using MODULE_OWNERSHIP.md rather than implementation assumptions.
 
 ---
 

@@ -17,7 +17,8 @@ Every contributor **must** read the following documents in order:
 1. `README.md`
 2. `MASTER_CONTEXT.md`
 3. `TEAM_IMPLEMENTATION_GUIDE.md`
-4. `CONTRIBUTING.md`
+4. `MODULE_OWNERSHIP.md`
+5. `CONTRIBUTING.md`
 
 Implementation shall only begin after these documents have been understood.
 
@@ -90,6 +91,7 @@ Examples include:
 - Mobile
 - AI
 - IoT
+- Digital Twin
 
 Contributors shall:
 
@@ -132,6 +134,7 @@ Before requesting code generation, instruct the AI to:
 
 - Read `MASTER_CONTEXT.md`.
 - Read `TEAM_IMPLEMENTATION_GUIDE.md`.
+- Read `MODULE_OWNERSHIP.md`
 - Treat both documents as mandatory specifications.
 - Preserve all architectural principles.
 

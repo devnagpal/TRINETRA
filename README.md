@@ -125,6 +125,7 @@ TRINETRA/
 ├── mobile/
 ├── ai/
 ├── iot/
+├── digital-twin/
 ├── docs/
 ├── datasets/
 ├── assets/

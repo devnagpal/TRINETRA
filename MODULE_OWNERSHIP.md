@@ -2,11 +2,6 @@
 
 # TRINETRA Module Ownership & Integration Contract
 
-> **Document Classification:** Engineering Governance Document  
-> **Status:** Mandatory  
-> **Authority:** MASTER_CONTEXT.md  
-> **Applies To:** Every Team Member, Contributor, AI Assistant, and Future Maintainer
-
 ---
 
 # 1. Purpose
